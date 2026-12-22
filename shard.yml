@@ -1,0 +1,10 @@
+name: ara3889
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Inclusive Meetings Guide — interactive guide to accessible meetings good practices with examples and frequently asked questions (ARA 3889, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3889:
+    main: src/main.cr
