@@ -1,0 +1,33 @@
+{
+ "n": 3889,
+ "name": "Inclusive Meetings Guide",
+ "function": "interactive guide to accessible meetings good practices with examples and frequently asked questions",
+ "palette": "#bef264",
+ "layout": "pilltop",
+ "port": 38890,
+ "defaults": [
+  15.0,
+  42.0,
+  20.0,
+  10.0
+ ],
+ "result": [
+  630.0,
+  45.0,
+  0.67,
+  10.5
+ ],
+ "inputs": [
+  "Guide topics",
+  "Minutes per topic",
+  "Frequently asked questions",
+  "Worked examples"
+ ],
+ "outputs": [
+  "Reading time (min)",
+  "Topics + FAQs + examples",
+  "Examples per topic",
+  "Reading time (hours)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M14 96 H44 V72 H70 V48 H106\" fill=\"none\" stroke=\"#bef264\" stroke-width=\"9\"/></svg>"
+}
